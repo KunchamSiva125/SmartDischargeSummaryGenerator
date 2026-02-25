@@ -1,5 +1,5 @@
-📦 Smart Discharge AI Summary Generator –  Description
-1️⃣ Authentication & Authorization Module
+#📦 Smart Discharge AI Summary Generator –  Description
+**1️⃣ Authentication & Authorization Module**
 📌 Purpose
 
 Handles secure login and role-based access for Doctors, Patients, and Admin.
