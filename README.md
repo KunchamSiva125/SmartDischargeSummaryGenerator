@@ -1,10 +1,12 @@
 #📦 Smart Discharge AI Summary Generator –  Description
+
+___________________________________________________________________________________________________________________________________________________________________________
 **1️⃣ Authentication & Authorization Module**
-📌 Purpose
+**📌 Purpose**
 
-Handles secure login and role-based access for Doctors, Patients, and Admin.
+**Handles secure login and role-based access for Doctors, Patients, and Admin.***
 
-🔧 Technologies Used
+**🔧 Technologies Used**
 
 Amazon RDS
 
@@ -12,7 +14,7 @@ Role-based access control
 
 IAM-based secure backend access
 
-⚙️ Functionality
+**⚙️ Functionality**
 
 User credential validation
 
@@ -22,16 +24,18 @@ Secure database connection using RDS endpoint
 
 Session handling
 
-🎯 Outcome
+**🎯 Outcome***
 
 Ensures secure, scalable, and HIPAA-aligned authentication system.
 
-2️⃣ Doctor Dashboard Module
-📌 Purpose
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+**2️⃣ Doctor Dashboard Module**
+**📌 Purpose**
 
 Allows doctors to manage patients and generate AI-based discharge summaries.
 
-🔧 Technologies Used
+**🔧 Technologies Used**
 
 React (Frontend)
 
@@ -39,7 +43,7 @@ FastAPI (Backend)
 
 Amazon RDS
 
-⚙️ Features
+**⚙️ Features**
 
 View all patient records
 
@@ -53,17 +57,19 @@ Trigger AI summary generation
 
 Use customizable discharge templates
 
-🎯 Outcome
+**🎯 Outcome**
 
 Reduces documentation workload and improves workflow efficiency.
 
-3️⃣ AI Summary Generation Module
-📌 Purpose
+__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+**3️⃣ AI Summary Generation Module**
+**📌 Purpose**
 
 Automates discharge summary creation using AI and NLP.
 
-🔄 Workflow
-Phase 1 – Data Extraction
+**🔄 Workflow**
+*Phase 1 – Data Extraction*
 
 OCR.Space API extracts:
 
@@ -73,31 +79,31 @@ Diagnoses
 
 Clinical notes
 
-Phase 2 – AI Processing
+*Phase 2 – AI Processing*
 
 Models Used:
 
-GPT-4o
+  1. GPT-4o
 
-Gemini 1.5 Flash
+  2. Gemini 1.5 Flash
 
-T5-small
+  3. T5-small
 
-SpaCy (en_core_web_sm)
+  4. SpaCy (en_core_web_sm)
 
-🔧 Supporting Libraries
+**🔧 Supporting Libraries**
 
-Transformers
+  1. Transformers
 
-Httpx
+  2. Httpx
 
-Jinja2
+  3.Jinja2
 
-Mem0
+  4. Mem0
 
-Agno
+  5. Agno
 
-⚙️ Functionality
+**⚙️ Functionality**
 
 Extract medical terms
 
@@ -107,22 +113,23 @@ Convert technical language into patient-friendly content
 
 Structure summary into standardized format
 
-🎯 Outcome
+**🎯 Outcome**
 
 Creates accurate, structured, and understandable discharge summaries.
 
-4️⃣ File Storage & S3 Integration Module
-📌 Purpose
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+**4️⃣ File Storage & S3 Integration Module**
+**📌 Purpose**
 
 Secure storage and retrieval of generated summaries.
 
-🔧 Technologies Used
+*🔧 Technologies Used*
 
-Amazon S3
+  1. Amazon S3
 
-IAM Access Keys
+  2. IAM Access Keys
 
-⚙️ Workflow
+*⚙️ Workflow*
 
 AI-generated summary is finalized
 
@@ -134,16 +141,17 @@ Object ID stored in RDS
 
 Patient accesses file via dashboard
 
-🎯 Outcome
+**🎯 Outcome**
 
 Provides scalable, secure, and reliable storage of medical reports.
 
-5️⃣ Patient Dashboard Module
-📌 Purpose
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+**5️⃣ Patient Dashboard Module**
+**📌 Purpose**
 
 Allows patients to securely view and download discharge summaries.
 
-🔧 Technologies Used
+*🔧 Technologies Used*
 
 React
 
@@ -151,7 +159,7 @@ FastAPI
 
 S3 Integration
 
-⚙️ Features
+*⚙️ Features*
 
 Secure login
 
@@ -161,16 +169,19 @@ Download reports
 
 Access medication & follow-up instructions
 
-🎯 Outcome
+**🎯 Outcome**
 
 Improves patient understanding and care continuity.
 
-6️⃣ Admin Dashboard & Monitoring Module
-📌 Purpose
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+**6️⃣ Admin Dashboard & Monitoring Module**
+**📌 Purpose**
 
 Monitors system health and manages users.
 
-🔧 Technologies Used
+*🔧 Technologies Used*
 
 Amazon CloudWatch
 
@@ -178,7 +189,7 @@ Admin interface
 
 IAM policies
 
-⚙️ Features
+*⚙️ Features*
 
 View all doctors & patients
 
@@ -190,49 +201,53 @@ Performance monitoring
 
 Error tracking
 
-🎯 Outcome
+**🎯 Outcome**
 
 Ensures system stability, performance optimization, and compliance.
 
-7️⃣ IAM & Security Module
-📌 Purpose
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+**7️⃣ IAM & Security Module**
+**📌 Purpose**
 
 Ensures secure access to AWS resources.
 
-🔧 Technologies Used
+*🔧 Technologies Used*
 
 AWS Identity and Access Management
 
-⚙️ Configuration
+*⚙️ Configuration*
 
 IAM User: discharge-iq-app-user
 
-Permissions:
+*Permissions:*
 
 S3 access
 
 CloudWatch logs access
 
-🎯 Outcome
+**🎯 Outcome**
 
 Prevents unauthorized access and protects sensitive patient data.
 
-8️⃣ Cloud Deployment Module
-📌 Purpose
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+**8️⃣ Cloud Deployment Module**
+**📌 Purpose***
 
 Hosts and deploys the application on cloud infrastructure.
 
-🔧 Technologies Used
+*🔧 Technologies Used*
 
-AWS EC2
+  1. AWS EC2
 
-RDS
+  2. RDS
 
-S3
+  3.S3
 
-IAM
+  4. IAM
 
-⚙️ Functionality
+**⚙️ Functionality*
 
 Backend deployed on EC2
 
