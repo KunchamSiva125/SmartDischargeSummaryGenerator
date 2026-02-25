@@ -1,0 +1,54 @@
+{
+    "summary": "# 📘 DISCHARGE SUMMARY — HARSHITH\n\n## 🩺 WHAT HAPPENED\n\n**harshith** was admitted to the hospital for treatment of **Cancer**. The care team worked to ensure he received comprehensive treatment throughout the stay.\n\n## 📋 YOUR HOSPITAL STAY\n\nDuring his time in the hospital, the following care was provided:\n\nHere is a summary of what happened during his hospital stay:\n\n- [AI Report Analysis]:\n### EXTRACTED MEDICAL RECORD (via OCR)\n\nTESTS 35-47 27 2/1 20 -45 15000 - 45000 RESULTS COMPLETE BLOOD COUNT Haemoglobin R.B.C.\n- Count Total WBC Count : 20.9 : 7.2 : 10000 RED CELL ABSOLUTE VALUES Packed Cell Volume : 36.6 Mean Corpuscular Volume : 75 0 Mean Corpuscular : 34.5 Hemoglobin Mean corpuscular Hb Con.\n- : 32 7 Neutrophils Lymphocytes Eosinophil Monocytes Basophils : 764 : 03 : 02 : 00 PERIPHRAL SMEAR EXAMINATION Platelets : 329000 BLOOD CANCER UNITS gm/dl mil/cmm /cmm cu micron picograms g/dl /cmm End of Report REFERENCE RANGE 12 -16 5.5 -8.2 4000-11000 76 -96 32 -36 40-70 06 0-8 0-1 Dr.\n- Gitte K.S.\n- Pathologist\n\n\n## 💊 MEDICINES TO TAKE AT HOME\n\nThe following medicines have been prescribed for your recovery. Please take them exactly as directed:\n\n**1. Ondansetron 4 mg** — Take **1 tablet every 8 hours as needed**.\n   _Why:_ This medicine helps with nausea / vomiting prevention.\n\n**2. Filgrastim Injection 300 mcg** — Take **Once daily for 3 days post-discharge**.\n   _Why:_ This medicine helps with neutropenia prevention.\n\n**3. Pantoprazole 40 mg** — Take **1 tablet before breakfast**.\n   _Why:_ This medicine helps with gastric protection.\n\n## 📅 WHAT TO DO NEXT (FOLLOW-UP)\n\nPlease visit your primary doctor as advised for a check-up to ensure your recovery is on track.\n\n## ⚠️ GO TO THE HOSPITAL IMMEDIATELY IF YOU NOTICE:\n\nYour safety is the top priority. **Call your doctor or go to the nearest Emergency Room immediately** if you experience any of the following:\n\n- 🚨 **Fever above 100.4°F (38°C)** that does not go down with medicine\n- 🚨 **Severe chest pain** or difficulty breathing\n- 🚨 **Sudden weakness, confusion, or fainting**\n- 🚨 **Heavy bleeding, pus, or worsening pain** at the surgical site\n- 🚨 **Uncontrollable vomiting** or inability to keep fluids down\n\n_Do not hesitate — it is always better to be checked and reassured than to wait too long._\n",
+    "local_ai_summary": "Local summarization is being initialized. Please try again in 1-2 minutes.",
+    "keywords": [
+        "Mean",
+        "Report",
+        "BLOOD",
+        "Count",
+        "Volume",
+        "Corpuscular",
+        "dl",
+        "AI",
+        "Analysis",
+        "EXTRACTED"
+    ],
+    "clinical_data": {
+        "primary_diagnosis": "Cancer",
+        "secondary_diagnoses": "",
+        "progress_notes": "\n\n[AI Report Analysis]:\n### EXTRACTED MEDICAL RECORD (via OCR)\n\nTESTS 35-47 27 2/1 20 -45 15000 - 45000 RESULTS COMPLETE BLOOD COUNT Haemoglobin R.B.C. Count Total WBC Count : 20.9 : 7.2 : 10000 RED CELL ABSOLUTE VALUES Packed Cell Volume : 36.6 Mean Corpuscular Volume : 75 0 Mean Corpuscular : 34.5 Hemoglobin Mean corpuscular Hb Con. : 32 7 Neutrophils Lymphocytes Eosinophil Monocytes Basophils : 764 : 03 : 02 : 00 PERIPHRAL SMEAR EXAMINATION Platelets : 329000 BLOOD CANCER UNITS gm/dl mil/cmm /cmm cu micron picograms g/dl /cmm End of Report REFERENCE RANGE 12 -16 5.5 -8.2 4000-11000 76 -96 32 -36 40-70 06 0-8 0-1 Dr. Gitte K.S. Pathologist",
+        "lab_results": "",
+        "imaging_reports": "",
+        "physical_exam": "",
+        "status_at_discharge": "",
+        "medications": [
+            {
+                "name": "Ondansetron 4 mg",
+                "dosage": "1 tablet every 8 hours as needed",
+                "frequency": "",
+                "indication": "Nausea / Vomiting prevention",
+                "status": "New"
+            },
+            {
+                "name": "Filgrastim Injection 300 mcg",
+                "dosage": "Once daily for 3 days post-discharge",
+                "frequency": "",
+                "indication": "Neutropenia prevention",
+                "status": "New"
+            },
+            {
+                "name": "Pantoprazole 40 mg",
+                "dosage": "1 tablet before breakfast",
+                "frequency": "",
+                "indication": "Gastric protection",
+                "status": "New"
+            }
+        ],
+        "followup": "",
+        "red_flags": "",
+        "patient_id": 5,
+        "patient_name": "harshith",
+        "patient_age": 20,
+        "patient_gender": "MALE"
+    }
+}

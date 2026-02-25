@@ -1,0 +1,28 @@
+{
+    "summary": "# DISCHARGE SUMMARY\n\n**Patient Name:** Gambhir\n**Age/Gender:** 32/Gender.MALE\n**Admission Date:** N/A\n**Discharge Date:** N/A\n\n## 🩺 PRIMARY DIAGNOSIS\nN/A\n\n## 📝 CLINICAL COURSE\n\n\n[AI Report Analysis]:\n### EXTRACTED MEDICAL RECORD (via OCR)\n\nComplete Blood Count Test Hemoglobin RBC Count Hematocrit MCV MCH MCHC RDW CV 1-6 2-10 0-2 Result 14.5 4.79 43B 90B 302 334 13.60 10570 73 19 02 06 00 150000 H 14.00 Unit gld L million/cmm fL pg gld L lcmm 40 - 80 20 - 40 /cmm fL Biological Ref. Interval 13.0- 16.5 4.5 - 5.5 40 - 49 83- 101 27.1 -32.5 32.5 - 36.7 11.6- 14 4000 - 10000 Absolute Count Total WBC and Differential Count WBC Count Differential Count Neutrophils Lym ph ocytes Eosinophils Monocytes Basophils Platelet Count MPV Peripheral Smear Examination RBC Morphology WBC Morphology Platelets Morphology Parasites Erythrocyte Sedimentation Rate 7716 2008 211 634 lcmm /cmm /cmm /cmm /cmm 2000 - 6700 1100 - 3300 00 - 400 200 - 700 o- 100 150000 -410000 7.5- 10.3 Normochromic Normocytic WBCs Series Shows Normal Morphology Platelets are adequate with normal morphology. Malarial parasite is not detected.\n\n## 🏥 FOLLOW-UP INSTRUCTIONS\n**Plan:** \n\n## ⚠️ CRITICAL RED FLAGS\n\n",
+    "local_ai_summary": "Local summarization is being initialized. Please try again in 1-2 minutes.",
+    "keywords": [
+        "Count",
+        "Morphology",
+        "WBC",
+        "RBC",
+        "gld",
+        "L",
+        "fL",
+        "lcmm",
+        "Differential",
+        "Platelets"
+    ],
+    "clinical_data": {
+        "progress_notes": "\n\n[AI Report Analysis]:\n### EXTRACTED MEDICAL RECORD (via OCR)\n\nComplete Blood Count Test Hemoglobin RBC Count Hematocrit MCV MCH MCHC RDW CV 1-6 2-10 0-2 Result 14.5 4.79 43B 90B 302 334 13.60 10570 73 19 02 06 00 150000 H 14.00 Unit gld L million/cmm fL pg gld L lcmm 40 - 80 20 - 40 /cmm fL Biological Ref. Interval 13.0- 16.5 4.5 - 5.5 40 - 49 83- 101 27.1 -32.5 32.5 - 36.7 11.6- 14 4000 - 10000 Absolute Count Total WBC and Differential Count WBC Count Differential Count Neutrophils Lym ph ocytes Eosinophils Monocytes Basophils Platelet Count MPV Peripheral Smear Examination RBC Morphology WBC Morphology Platelets Morphology Parasites Erythrocyte Sedimentation Rate 7716 2008 211 634 lcmm /cmm /cmm /cmm /cmm 2000 - 6700 1100 - 3300 00 - 400 200 - 700 o- 100 150000 -410000 7.5- 10.3 Normochromic Normocytic WBCs Series Shows Normal Morphology Platelets are adequate with normal morphology. Malarial parasite is not detected.",
+        "lab_results": "",
+        "imaging_reports": "",
+        "medications": [],
+        "followup": "",
+        "red_flags": "",
+        "patient_id": 1,
+        "patient_name": "Gambhir",
+        "patient_age": 32,
+        "patient_gender": "MALE"
+    }
+}

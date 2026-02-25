@@ -1,0 +1,80 @@
+import React from 'react';
+import { NavLink } from 'react-router-dom';
+import {
+    LayoutDashboard,
+    Calendar,
+    FileText,
+    History,
+    TestTube,
+    UserRound,
+    Settings,
+    LogOut,
+    PlusCircle
+} from 'lucide-react';
+import { useAuthStore } from '../store/auth';
+
+const SidebarItem = ({ icon: Icon, label, to, badge }) => (
+    <NavLink
+        to={to}
+        className={({ isActive }) => `
+            flex items-center justify-between px-4 py-3 rounded-xl transition-all duration-200 group
+            ${isActive
+                ? 'bg-teal-600 text-white shadow-lg shadow-teal-100'
+                : 'text-gray-500 hover:bg-teal-50 hover:text-teal-600'}
+        `}
+    >
+        <div className="flex items-center space-x-3">
+            <Icon size={20} className="group-hover:scale-110 transition-transform" />
+            <span className="font-medium">{label}</span>
+        </div>
+        {badge && (
+            <span className="bg-red-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full">
+                {badge}
+            </span>
+        )}
+    </NavLink>
+);
+
+const DashboardSidebar = () => {
+    const logout = useAuthStore((state) => state.logout);
+
+    const menuItems = [
+        { icon: LayoutDashboard, label: 'Dashboard', to: '/patient/dashboard' },
+        { icon: FileText, label: 'Summary', to: '/patient/dashboard' }, // Pointing to dashboard or a specific summary page if created
+        { icon: Calendar, label: 'Appointment', to: '/patient/appointments' },
+        { icon: TestTube, label: 'Upcoming Test', to: '/patient/tests' },
+        { icon: UserRound, label: 'Doctor Notes', to: '/patient/notes' },
+    ];
+
+    return (
+        <aside className="w-64 bg-white border-r border-gray-100 flex flex-col h-screen sticky top-0">
+            <div className="p-6 mb-4">
+                <div className="flex items-center space-x-2 text-teal-600">
+                    <div className="bg-teal-600 p-1.5 rounded-lg">
+                        <PlusCircle className="text-white" size={24} />
+                    </div>
+                    <span className="text-xl font-bold tracking-tight text-gray-900 leading-tight">Patient Portal</span>
+                </div>
+            </div>
+
+            <nav className="flex-1 px-4 space-y-1 overflow-y-auto custom-scrollbar">
+                {menuItems.map((item, idx) => (
+                    <SidebarItem key={idx} {...item} />
+                ))}
+            </nav>
+
+            <div className="p-4 border-t border-gray-50 flex flex-col space-y-2">
+                <SidebarItem icon={Settings} label="Settings" to="/settings" />
+                <button
+                    onClick={logout}
+                    className="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-500 hover:bg-red-50 hover:text-red-600 transition-all duration-200 w-full"
+                >
+                    <LogOut size={20} />
+                    <span className="font-medium">Logout</span>
+                </button>
+            </div>
+        </aside>
+    );
+};
+
+export default DashboardSidebar;
